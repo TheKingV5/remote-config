@@ -1,5 +1,6 @@
 # repo_path	upstream_url	label
 ACL4SSR-youshandefeiyang/ACL4SSR_Online_Full_NoAuto.ini	https://raw.githubusercontent.com/youshandefeiyang/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_NoAuto.ini	默认
+ACL4SSR-youshandefeiyang/ACL4SSR_Online_Full_AdblockPlus.ini	https://raw.githubusercontent.com/youshandefeiyang/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_AdblockPlus.ini	默认（自动测速）
 webcdn/SONY.ini	https://raw.githubusercontent.com/youshandefeiyang/webcdn/main/SONY.ini	默认（索尼电视专用）
 gist-tindy2013/default_with_clash_adg.yml	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/default_with_clash_adg.yml	默认（附带用于 Clash 的 AdGuard DNS）
 ACL4SSR-Dream/ACL4SSR_Online_Full_Dream.ini	https://raw.githubusercontent.com/WC-Dream/ACL4SSR/WD/Clash/config/ACL4SSR_Online_Full_Dream.ini	ACL_全分组 Dream修改版
