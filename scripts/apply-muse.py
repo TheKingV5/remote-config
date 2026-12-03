@@ -7,8 +7,10 @@ Muse additions on top of it, so the custom copy always follows upstream
 updates while keeping the Muse group and rules.
 
 Muse additions:
-  - 11 ruleset lines (DOMAIN-SUFFIX -> Muse group), inserted after the last
-    Ai-platform ruleset line.
+  - 1 ruleset line pointing at the Loon Muse rule list
+    (juner922/muse-loon-rules, MuseAI.list), inserted after the last
+    Ai-platform ruleset line. The list covers the previous 11 inline
+    domains plus 13 more (VM infra, WhatsApp, extra Meta infra).
   - 1 custom_proxy_group line (select), inserted after the Ai-platform group.
 
 Idempotent: any existing Muse lines are stripped first, so running the
@@ -22,11 +24,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "ACL4SSR-youshandefeiyang" / "ACL4SSR_Online_Full_AdblockPlus.ini"
 DST = ROOT / "custom" / "ACL4SSR_Online_Full_AdblockPlus.ini"
 
-MUSE_DOMAINS = [
-    "muse.ai", "meta.ai", "meta.com", "atmeta.com",
-    "metaaiusercontent.com", "metaaivm.com", "museai.com",
-    "facebook.com", "instagram.com", "fbcdn.net", "cdninstagram.com",
-]
+MUSE_RULESET_URL = (
+    "https://raw.githubusercontent.com/juner922/muse-loon-rules/main/MuseAI.list"
+)
 MUSE_GROUP = (
     "custom_proxy_group=Ⓜ️ Muse`select`[]🚀 节点选择`[]♻️ 自动选择`[]🔯 故障转移"
     "`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点"
@@ -48,8 +48,7 @@ def main() -> int:
         print("ERROR: no 'ruleset=💬 Ai平台' anchor in main config", file=sys.stderr)
         return 1
     insert_at = ai_rule_idx[-1] + 1
-    muse_rules = [f"ruleset=Ⓜ️ Muse,[]DOMAIN-SUFFIX,{d}" for d in MUSE_DOMAINS]
-    lines[insert_at:insert_at] = muse_rules
+    lines.insert(insert_at, f"ruleset=Ⓜ️ Muse,{MUSE_RULESET_URL}")
 
     # Anchor 2: Ai-platform proxy group line.
     ai_group_idx = [i for i, l in enumerate(lines)
@@ -61,8 +60,7 @@ def main() -> int:
     lines.insert(ai_group_idx[0] + 1, MUSE_GROUP)
 
     DST.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {DST} ({len(lines)} lines, "
-          f"{len(MUSE_DOMAINS)} Muse rules + 1 group)")
+    print(f"wrote {DST} ({len(lines)} lines, Muse ruleset URL + 1 group)")
     return 0
 
 
