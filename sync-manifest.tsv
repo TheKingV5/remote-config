@@ -1,0 +1,63 @@
+# repo_path	upstream_url	label
+ACL4SSR-youshandefeiyang/ACL4SSR_Online_Full_NoAuto.ini	https://raw.githubusercontent.com/youshandefeiyang/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_NoAuto.ini	默认
+ACL4SSR-youshandefeiyang/ACL4SSR_Online_Full_AdblockPlus.ini	https://raw.githubusercontent.com/youshandefeiyang/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_AdblockPlus.ini	默认（自动测速）
+webcdn/SONY.ini	https://raw.githubusercontent.com/youshandefeiyang/webcdn/main/SONY.ini	默认（索尼电视专用）
+gist-tindy2013/default_with_clash_adg.yml	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/default_with_clash_adg.yml	默认（附带用于 Clash 的 AdGuard DNS）
+ACL4SSR-Dream/ACL4SSR_Online_Full_Dream.ini	https://raw.githubusercontent.com/WC-Dream/ACL4SSR/WD/Clash/config/ACL4SSR_Online_Full_Dream.ini	ACL_全分组 Dream修改版
+ACL4SSR-Dream/ACL4SSR_Mini_Dream.ini	https://raw.githubusercontent.com/WC-Dream/ACL4SSR/WD/Clash/config/ACL4SSR_Mini_Dream.ini	ACL_精简分组 Dream修改版
+ClashRule-justdoiting/GeneralClashRule.ini	https://raw.githubusercontent.com/justdoiting/ClashRule/main/GeneralClashRule.ini	emby-TikTok-流媒体分组-去广告加强版
+ClashRule-cutethotw/GeneralClashRule.ini	https://raw.githubusercontent.com/cutethotw/ClashRule/main/GeneralClashRule.ini	流媒体通用分组
+ACL4SSR/ACL4SSR_Online.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online.ini	ACL_默认版
+ACL4SSR/ACL4SSR_Online_NoAuto.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_NoAuto.ini	ACL_无测速版
+ACL4SSR/ACL4SSR_Online_AdblockPlus.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_AdblockPlus.ini	ACL_去广告版
+ACL4SSR/ACL4SSR_Online_MultiCountry.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_MultiCountry.ini	ACL_多国家版
+ACL4SSR/ACL4SSR_Online_NoReject.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_NoReject.ini	ACL_无Reject版
+ACL4SSR/ACL4SSR_Online_Mini_NoAuto.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini_NoAuto.ini	ACL_无测速精简版
+ACL4SSR/ACL4SSR_Online_Full.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full.ini	ACL_全分组版
+ACL4SSR/ACL4SSR_Online_Full_Google.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_Google.ini	ACL_全分组谷歌版
+ACL4SSR/ACL4SSR_Online_Full_MultiMode.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_MultiMode.ini	ACL_全分组多模式版
+ACL4SSR/ACL4SSR_Online_Full_Netflix.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_Netflix.ini	ACL_全分组奈飞版
+ACL4SSR/ACL4SSR_Online_Mini.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini.ini	ACL_精简版
+ACL4SSR/ACL4SSR_Online_Mini_AdblockPlus.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini_AdblockPlus.ini	ACL_去广告精简版
+ACL4SSR/ACL4SSR_Online_Mini_Fallback.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini_Fallback.ini	ACL_Fallback精简版
+ACL4SSR/ACL4SSR_Online_Mini_MultiCountry.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini_MultiCountry.ini	ACL_多国家精简版
+ACL4SSR/ACL4SSR_Online_Mini_MultiMode.ini	https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Mini_MultiMode.ini	ACL_多模式精简版
+merlinclash/ZHANG.ini	https://raw.githubusercontent.com/flyhigherpi/merlinclash_clash_related/master/Rule_config/ZHANG.ini	常规规则
+subweb-s3-special/phaors.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/special/phaors.ini	PharosPro无测速
+ini-OoHHHHHHH/config.ini	https://raw.githubusercontent.com/OoHHHHHHH/ini/master/config.ini	OoHHHHHHH
+ini-OoHHHHHHH/cfw-tap.ini	https://raw.githubusercontent.com/OoHHHHHHH/ini/master/cfw-tap.ini	CFW-TAP
+sub-ini-lhl77/tsutsu-full.ini	https://raw.githubusercontent.com/lhl77/sub-ini/main/tsutsu-full.ini	lhl77全分组（定期更新）
+sub-ini-lhl77/tsutsu-mini-gfw.ini	https://raw.githubusercontent.com/lhl77/sub-ini/main/tsutsu-mini-gfw.ini	lhl77简易版（定期更新）
+gist-tindy2013/connershua_new.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/connershua_new.ini	ConnersHua 神机规则 Outbound
+gist-tindy2013/connershua_backtocn.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/connershua_backtocn.ini	ConnersHua 神机规则 Inbound 回国专用
+gist-tindy2013/lhie1_clash.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/lhie1_clash.ini	lhie1 洞主规则（使用 Clash 分组规则）
+gist-tindy2013/lhie1_dler.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/lhie1_dler.ini	lhie1 洞主规则完整版
+gist-tindy2013/ehpo1_main.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/ehpo1_main.ini	eHpo1 规则
+airports-Mazeorz/Examine.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Examine.ini	品云专属配置（仅香港区域分组）
+airports-Mazeorz/Examine_Full.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Examine_Full.ini	品云专属配置（全地域分组）
+gist-tindy2013/nzw9314_custom.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/nzw9314_custom.ini	nzw9314 规则
+gist-tindy2013/maicoo-l_custom.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/maicoo-l_custom.ini	maicoo-l 规则
+gist-tindy2013/dlercloud_lige_platinum.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/dlercloud_lige_platinum.ini	DlerCloud Platinum 李哥定制规则
+gist-tindy2013/dlercloud_lige_gold.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/dlercloud_lige_gold.ini	DlerCloud Gold 李哥定制规则
+gist-tindy2013/dlercloud_lige_silver.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/dlercloud_lige_silver.ini	DlerCloud Silver 李哥定制规则
+proxy-script/clash.ini	https://unpkg.com/proxy-script/config/Clash/clash.ini	ProxyStorage自用
+ShellClash/ShellClash.ini	https://github.com/UlinoyaPed/ShellClash/raw/master/rules/ShellClash.ini	ShellClash修改版规则 (by UlinoyaPed)
+subweb-s3-customized/convenience.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/convenience.ini	LinkCube
+subconverter-config-SleepyHeeead/customized/xianyu.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/xianyu.ini	咸鱼
+subweb-oss-customized/convenience.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/convenience.ini	便利店
+airports-Mazeorz/SSRcloud.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/SSRcloud.ini	CNIX
+ACL4SSR-Mazetsz/V2rayPro.ini	https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/config/V2rayPro.ini	Nirvana
+airports-Mazeorz/V2Pro.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/V2Pro.ini	V2Pro
+airports-Mazeorz/Stitch.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Stitch.ini	史迪仔-自动测速
+airports-Mazeorz/Stitch-Balance.ini	https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Stitch-Balance.ini	史迪仔-负载均衡
+subconverter-config-SleepyHeeead/customized/maying.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/maying.ini	Maying
+subweb-s3-customized/ytoo.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/ytoo.ini	Ytoo
+subconverter-config-SleepyHeeead/customized/nyancat.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/nyancat.ini	NyanCAT
+subweb-s3-customized/nexitally.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/nexitally.ini	Nexitally
+subconverter-config-SleepyHeeead/customized/socloud.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/socloud.ini	SoCloud
+subconverter-config-SleepyHeeead/customized/ark.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/ark.ini	ARK
+gist-tindy2013/n3ro_optimized.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/n3ro_optimized.ini	N3RO
+gist-tindy2013/scholar_optimized.ini	https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/scholar_optimized.ini	Scholar
+subweb-s3-customized/flower.ini	https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/flower.ini	Flowercloud
+subconverter-config-SleepyHeeead/special/netease.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/special/netease.ini	NeteaseUnblock
+subconverter-config-SleepyHeeead/special/basic.ini	https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/special/basic.ini	Basic
